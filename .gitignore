@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+.env
+*.log
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.jou
+*.wdb
+*.bit
+*.dcp
+xsim.dir/
