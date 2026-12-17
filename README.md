@@ -1,9 +1,8 @@
 # Subway Surfer FPGA VGA Game
 
 **UC Santa Cruz · Logic Design**  
-Verilog · Basys 3 FPGA · VGA · Simulation and waveform analysis
 
-Built a game inspired by Subway Surfers in Verilog on a Basys 3 FPGA. The player moves left or right to avoid trains while an on-screen bar tracks energy.
+Built a game inspired by Subway Surfers in Verilog on a Basys 3 FPGA. The player moves left or right to avoid trains while an on screen bar tracks energy.
 
 ## Design overview
 
