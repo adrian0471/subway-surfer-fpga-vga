@@ -5,21 +5,11 @@ Verilog · Basys 3 FPGA · VGA · Simulation and waveform analysis
 
 I built a lane-switching arcade game inspired by Subway Surfers. The player moves left or right to avoid moving trains while the display tracks energy. My focus was making the controller, moving objects and display agree on each game update.
 
-[Source layout](src/) · [Gameplay and verification captures](media/)
+[Verification plan](VERIFICATION.md) · [Source layout](src/) · [Capture guide](media/)
 
 ## Design overview
 
-```mermaid
-flowchart TD
-  B[Left and right buttons] --> S[Input synchronization]
-  S --> P[Player lane]
-  T[Train positions] --> C[Collision logic]
-  P --> C
-  C --> E[Energy state]
-  E --> V[VGA output]
-  P --> V
-  T --> V
-```
+![VGA runner functional diagram showing controls, state machines, collision logic and display](design.svg)
 
 This functional diagram groups the parts of the design by behavior.
 
