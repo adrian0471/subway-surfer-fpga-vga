@@ -1,26 +1,24 @@
-# FPGA VGA runner
+# Subway Surfer FPGA VGA Game
 
 **UC Santa Cruz · Logic Design**  
 Verilog · Basys 3 FPGA · VGA · Simulation and waveform analysis
 
-I built a lane-switching arcade game inspired by Subway Surfers. The player moves left or right to avoid moving trains while the display tracks energy. My focus was making the controller, moving objects and display agree on each game update.
-
-[Verification plan](VERIFICATION.md) · [Source layout](src/) · [Capture guide](media/)
+Built a game inspired by Subway Surfers in Verilog on a Basys 3 FPGA. The player moves left or right to avoid trains while an on-screen bar tracks energy.
 
 ## Design overview
 
-![VGA runner functional diagram showing controls, state machines, collision logic and display](design.svg)
+![FPGA game diagram showing controls, state machines, collision logic and display](design.svg)
 
 This functional diagram groups the parts of the design by behavior.
 
-- **Input and movement.** I synchronized pushbutton inputs and used a finite state machine to control player movement.
-- **Train motion.** I updated multiple object positions independently of the player.
-- **Collision and energy.** I compared player and train positions and tracked state for the energy bar.
-- **Video.** I displayed the player, obstacles and energy on a VGA monitor.
+- **Input and movement.** Synchronized pushbutton inputs and used a finite state machine to control player movement.
+- **Train motion.** Updated multiple object positions independently of the player.
+- **Collision and energy.** Compared player and train positions and tracked state for the energy bar.
+- **Video.** Displayed the player, obstacles and energy on a VGA monitor.
 
-## How I checked it
+## Verification
 
-I wrote simulation testbenches, inspected waveforms and debugged the design on the FPGA. For a movement bug, I want to see the raw button, synchronized input, movement update and player state on the same time axis. The first point where they disagree narrows the search.
+Wrote simulation testbenches, inspected waveforms and debugged the design on the FPGA.
 
 | Test case to repeat | Expected behavior |
 | --- | --- |
@@ -31,6 +29,4 @@ I wrote simulation testbenches, inspected waveforms and debugged the design on t
 
 ## Hardware and build
 
-A Basys 3 board drives a VGA monitor. The left and right buttons control the player. Rebuilding requires the original Verilog modules, testbenches and matching XDC pin assignments. This review copy documents the design while those files and the gameplay recording are being collected.
-
-This is an independent student project. No commercial game assets are included.
+A Basys 3 board drives a VGA monitor. The left and right buttons control the player. Rebuilding requires the original Verilog modules, testbenches and matching XDC pin assignments.
