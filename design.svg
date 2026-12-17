@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-labelledby="name desc">
+<title id="name">VGA runner functional overview</title><desc id="desc">Button input passes through synchronization to the player controller. Player and train positions drive collision detection and rendering. The energy state also feeds the VGA display.</desc>
+<defs><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#304365"/></pattern>
+<marker id="tip" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0L6 3 0 6Z" fill="#8baeff"/></marker></defs>
+<rect width="100%" height="100%" rx="12" fill="#0b1730"/><rect width="100%" height="100%" fill="url(#grid)"/>
+<g font-family="Consolas,monospace" font-size="16" letter-spacing="2" fill="#a8c3ff"><text x="39" y="48">INPUT</text><text x="286" y="48">STATE MACHINES</text><text x="535" y="48">GAME LOGIC</text><text x="787" y="48">DISPLAY</text></g>
+<g fill="none" stroke="#8baeff" stroke-width="2.5" marker-end="url(#tip)"><path d="M222 130H281"/><path d="M471 130H529"/><path d="M471 262H500V154H529"/><path d="M628 172V217"/><path d="M720 262H749V211H781"/><path d="M483 130V79H880V146"/><path d="M485 262V327H880V241"/></g>
+<g fill="#9cbaff"><circle cx="483" cy="130" r="5"/><circle cx="485" cy="262" r="5"/></g>
+<g stroke="#5475af" stroke-width="2" fill="#152c52"><rect x="38" y="90" width="184" height="82" rx="9"/><rect x="287" y="90" width="184" height="82" rx="9"/><rect x="287" y="221" width="184" height="82" rx="9"/><rect x="536" y="90" width="184" height="82" rx="9"/><rect x="536" y="221" width="184" height="82" rx="9"/><rect x="787" y="153" width="182" height="82" rx="9" fill="#224fd0" stroke="#769aff"/></g>
+<g fill="white" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="bold"><text x="130" y="125">Buttons</text><text x="379" y="125">Player</text><text x="379" y="256">Trains</text><text x="628" y="125">Collision</text><text x="628" y="256">Energy</text><text x="878" y="187">VGA</text></g>
+<g font-family="Arial,sans-serif" font-size="17" fill="#d5e4ff" text-anchor="middle"><text x="130" y="151">Synchronize</text><text x="379" y="151">Lane position</text><text x="379" y="282">Object positions</text><text x="628" y="151">Check overlap</text><text x="628" y="282">Track level</text><text x="878" y="214">Render pixels</text></g>
+<path stroke="#53dac4" stroke-width="3" fill="none" d="M40 267h32v-30h47v30h43v-30h47v30h16"/></svg>
